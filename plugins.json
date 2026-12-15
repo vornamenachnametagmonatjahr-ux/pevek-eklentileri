@@ -87,5 +87,28 @@
         "description": "HDFilmizle (hdfilmizle.to) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/HDFilmizle.cs3",
         "name": "HDFilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ultrahdfilmizle.com&sz=128",
+        "fileHash": "sha256-8f3eb4f0734e87e937fe218cc1a1f7bcb732513528c327a703fd38e301fbcaee",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri",
+        "fileSize": 132701,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "vornamenachnametagmonatjahr-ux"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12003,
+        "internalName": "UltraHDFilmIzle",
+        "description": "UltraHDFilmIzle (ultrahdfilmizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/UltraHDFilmIzle.cs3",
+        "name": "UltraHDFilmIzle"
     }
 ]
