@@ -1,0 +1,30 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "version": "2026.12.15",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "vornamenachnametagmonatjahr-ux",
+  "scrapers": [
+    {
+      "id": "filmmakinesi",
+      "name": "FilmMakinesi",
+      "description": "filmmakinesi.to — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "vornamenachnametagmonatjahr-ux",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmakinesi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
