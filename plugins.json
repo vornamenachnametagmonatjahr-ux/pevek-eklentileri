@@ -64,5 +64,28 @@
         "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/FilmMakinesi.cs3",
         "name": "FilmMakinesi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.to&sz=128",
+        "fileHash": "sha256-6d81a3183411c2783cd9d722e84c48c2b616a09e9744eb21650021f33c83c465",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri",
+        "fileSize": 132864,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "vornamenachnametagmonatjahr-ux"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12003,
+        "internalName": "HDFilmizle",
+        "description": "HDFilmizle (hdfilmizle.to) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/HDFilmizle.cs3",
+        "name": "HDFilmizle"
     }
 ]
