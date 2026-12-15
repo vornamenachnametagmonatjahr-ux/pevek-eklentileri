@@ -1,1 +1,25 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+        "fileHash": "sha256-64073292c39f091ba7d0f0c5e4848b054ac8fadb3029a9fe5bc92b5600cd5ebb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri",
+        "fileSize": 132772,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "vornamenachnametagmonatjahr-ux"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12005,
+        "internalName": "FilmMakinesi",
+        "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/FilmMakinesi.cs3",
+        "name": "FilmMakinesi"
+    }
+]
