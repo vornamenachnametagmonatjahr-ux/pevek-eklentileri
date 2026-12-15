@@ -90,6 +90,28 @@
         "mp4"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "ultrahdfilmizle",
+      "name": "UltraHDFilmIzle",
+      "description": "ultrahdfilmizle.com — Pêvek ile üretildi",
+      "version": "12.0.3",
+      "author": "vornamenachnametagmonatjahr-ux",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/ultrahdfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ultrahdfilmizle.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
     }
   ]
 }
