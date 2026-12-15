@@ -4,9 +4,9 @@
   "name": "CanliDizi14",
   "mainUrl": "https://www.canlidizi14.org",
   "lang": "tr",
-  "types": ["TvSeries"],
+  "types": ["TvSeries", "Movie", "Anime", "Documentary"],
   "iconUrl": "",
-  "version": 1,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
