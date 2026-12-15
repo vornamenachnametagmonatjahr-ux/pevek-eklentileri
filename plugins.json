@@ -89,6 +89,29 @@
         "name": "HDFilmizle"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
+        "fileHash": "sha256-40a84bb052abc41407668f225998fae1950e0c4a871a67b2a97924f34fa108f2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri",
+        "fileSize": 132700,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "vornamenachnametagmonatjahr-ux"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12003,
+        "internalName": "HDFilmKedisi",
+        "description": "HDFilmKedisi (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/HDFilmKedisi.cs3",
+        "name": "HDFilmKedisi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ultrahdfilmizle.com&sz=128",
         "fileHash": "sha256-8f3eb4f0734e87e937fe218cc1a1f7bcb732513528c327a703fd38e301fbcaee",
         "apiVersion": 1,
