@@ -1,5 +1,48 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=canlidizi14.org&sz=128",
+        "fileHash": "sha256-c83c9a9f4142acd917ca33dec832d7b2f2a6ca0c979dd6221bd818d74e57e9c5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri",
+        "fileSize": 132473,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "vornamenachnametagmonatjahr-ux"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12004,
+        "internalName": "CanliDizi14",
+        "description": "CanliDizi14 (canlidizi14.org) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/CanliDizi14.cs3",
+        "name": "CanliDizi14"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
+        "fileHash": "sha256-c0d823ccd3562e71561603585270fed9c71dc1e84af34a86b8ad28a17e4be967",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri",
+        "fileSize": 132374,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "vornamenachnametagmonatjahr-ux"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DDizi",
+        "description": "DDizi (ddizi.tel) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/DDizi.cs3",
+        "name": "DDizi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
         "fileHash": "sha256-64073292c39f091ba7d0f0c5e4848b054ac8fadb3029a9fe5bc92b5600cd5ebb",
         "apiVersion": 1,
