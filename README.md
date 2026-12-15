@@ -9,6 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (3)
+- CanliDizi14 — https://www.canlidizi14.org
 - DDizi — https://www.ddizi.tel
 - FilmMakinesi — https://filmmakinesi.to

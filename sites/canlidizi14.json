@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "canlidizi14",
+  "name": "CanliDizi14",
+  "mainUrl": "https://www.canlidizi14.org",
+  "lang": "tr",
+  "types": ["TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/?s={query}",
+    "method": "GET",
+    "body": null,
+    "item": "div.list-episodes",
+    "title": "[class*=title]@text || [class*=name]@text || a@title",
+    "href": "a@href",
+    "poster": "img@src",
+    "year": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Filmler",
+      "url": "{mainUrl}/filmler/page/{page}/",
+      "item": null
+    }
+  ],
+  "load": {
+    "title": "h1@text || meta[property=og:title]@content || .title h1@text",
+    "poster": "meta[property=og:image]@content",
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
+    "year": null,
+    "tags": null,
+    "episodes": {
+      "item": "div.alphabetical-category-index a.alphabetical-category-link",
+      "href": "@href",
+      "name": "@text",
+      "season": null,
+      "episode": null,
+      "seasonPages": null,
+      "poster": null,
+      "plot": null
+    },
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": null
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null
+}
