@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "id": "filmmakinesi",
+  "name": "FilmMakinesi",
+  "mainUrl": "https://filmmakinesi.to",
+  "lang": "tr",
+  "types": ["Movie", "TvSeries", "Anime", "Documentary"],
+  "iconUrl": "",
+  "version": 5,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/arama?s={query}",
+    "method": "GET",
+    "body": null,
+    "item": "div.content.row > div",
+    "title": ".title@text || [class*=title]@text || img@alt",
+    "href": "a@href",
+    "poster": "img@src",
+    "year": "span@text~~^\\(?((?:19|20)\\d{2})\\)?$",
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": null
+    },
+    {
+      "name": "Son Filmler",
+      "url": "{mainUrl}/",
+      "item": "#latestmovies div"
+    },
+    {
+      "name": "Keşfet",
+      "url": "{mainUrl}/kesfet/",
+      "item": null
+    },
+    {
+      "name": "Filmler",
+      "url": "{mainUrl}/filmler-fmuyqb/",
+      "item": null
+    },
+    {
+      "name": "Diziler",
+      "url": "{mainUrl}/yabanci-dizi-izle-fmjedu/",
+      "item": null
+    },
+    {
+      "name": "Kanallar",
+      "url": "{mainUrl}/kanallar/",
+      "item": null
+    },
+    {
+      "name": "Aksiyon",
+      "url": "{mainUrl}/tur/aksiyon-fm363z/film/",
+      "item": null
+    },
+    {
+      "name": "Aile",
+      "url": "{mainUrl}/tur/aile-fm2/film/",
+      "item": null
+    },
+    {
+      "name": "Animasyon",
+      "url": "{mainUrl}/tur/animasyon-fmy3me/film/",
+      "item": null
+    },
+    {
+      "name": "Belgesel",
+      "url": "{mainUrl}/tur/belgesel/film/",
+      "item": null
+    }
+  ],
+  "load": {
+    "title": "h1@text || meta[property=og:title]@content || title@text",
+    "poster": "meta[property=og:image]@content",
+    "plot": "meta[property=og:description]@content || .description@text || meta[name=description]@content",
+    "year": "[class*=date]@text~~((?:19|20)\\d{2})",
+    "tags": null,
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": {
+      "item": "div.content > div",
+      "title": "img@alt || a@text || @text",
+      "href": "a@href",
+      "poster": "img@src"
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null
+}
