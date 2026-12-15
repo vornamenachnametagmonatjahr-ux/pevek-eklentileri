@@ -1,12 +1,13 @@
 {
-  "builtAt": "2026-12-15T09:42:54.616Z",
+  "builtAt": "2026-12-15T09:43:48.505Z",
   "repo": "vornamenachnametagmonatjahr-ux/pevek-eklentileri",
-  "sites": 2,
+  "sites": 3,
   "bundles": 0,
   "cloudstreamModules": [
+    "CanliDizi14",
     "DDizi",
     "FilmMakinesi"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 3,
   "errors": []
 }

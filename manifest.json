@@ -5,6 +5,28 @@
   "author": "vornamenachnametagmonatjahr-ux",
   "scrapers": [
     {
+      "id": "canlidizi14",
+      "name": "CanliDizi14",
+      "description": "canlidizi14.org — Pêvek ile üretildi",
+      "version": "12.0.4",
+      "author": "vornamenachnametagmonatjahr-ux",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/canlidizi14.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=canlidizi14.org&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "ddizi",
       "name": "DDizi",
       "description": "ddizi.tel — Pêvek ile üretildi",
