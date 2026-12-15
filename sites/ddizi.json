@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "ddizi",
+  "name": "DDizi",
+  "mainUrl": "https://www.ddizi.tel",
+  "lang": "tr",
+  "types": ["TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/arama/",
+    "method": "POST",
+    "body": "arama={query}",
+    "item": "div.content_ > div",
+    "title": "a@title || img@alt || a@text",
+    "href": "a@href",
+    "poster": "img@data-src",
+    "year": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": "#ortaicerik > div"
+    },
+    {
+      "name": "Yeni Eklenenler",
+      "url": "{mainUrl}/yeni-eklenenler10",
+      "item": "div.content_ > div"
+    },
+    {
+      "name": "Eski Diziler",
+      "url": "{mainUrl}/eski.diziler",
+      "item": "div.row > div"
+    },
+    {
+      "name": "Yabancı Diziler",
+      "url": "{mainUrl}/yabanci-dizi-izle2",
+      "item": "div.row > div"
+    }
+  ],
+  "load": {
+    "title": "title@text",
+    "poster": null,
+    "plot": "meta[name=description]@content",
+    "year": null,
+    "tags": null,
+    "episodes": {
+      "item": "ul.list_ li",
+      "href": "a@href",
+      "name": "a@text || @text",
+      "season": null,
+      "episode": null,
+      "seasonPages": null,
+      "poster": null,
+      "plot": null
+    },
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": null
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null
+}
