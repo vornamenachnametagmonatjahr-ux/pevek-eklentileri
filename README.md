@@ -10,5 +10,6 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/vornamenachnam
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/vornamenachnametagmonatjahr-ux/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
+- **DDizi** — https://www.ddizi.tel
 - **FilmMakinesi** — https://filmmakinesi.to
 
